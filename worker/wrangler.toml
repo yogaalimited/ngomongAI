@@ -1,0 +1,7 @@
+name = "ngomong-ai-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+OPENAI_MODEL = "gpt-4.1-mini"
+# Setelah deploy, atur ALLOWED_ORIGIN ke URL GitHub Pages milikmu.

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100b20">
+  <title>NGOMONG AI — Your Robot Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><b>NGOMONG AI</b><small>ROBOT COMPANION</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="side-label">YOUR SPACE</div>
+      <button class="side-link active"><span>◈</span> AI Assistant</button>
+      <button class="side-link" id="voiceShortcut"><span>♫</span> Voice mode</button>
+      <button class="side-link" id="clearChat"><span>⌫</span> Clear conversation</button>
+      <div class="sidebar-bottom"><div class="status-dot"></div><span>Robot systems ready</span><small>v1.0</small></div>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <div><div class="eyebrow">YOUR PERSONAL AI</div><h1>Meet your assistant.</h1></div>
+        <div class="top-actions"><span class="online-pill"><i></i> ONLINE</span><button class="icon-btn" id="soundToggle" title="Toggle voice replies">🔊</button></div>
+      </header>
+
+      <section class="hero">
+        <div class="robot-stage" id="robotStage" aria-label="Robot assistant">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="platform"><div></div><div></div></div>
+          <div class="robot">
+            <div class="antenna"><i></i></div>
+            <div class="head">
+              <div class="ear ear-left"></div><div class="ear ear-right"></div>
+              <div class="face"><div class="eyes"><i class="eye"></i><i class="eye"></i></div><div class="mouth"></div></div>
+              <div class="head-gloss"></div>
+            </div>
+            <div class="neck"></div>
+            <div class="body"><div class="chest-light"></div><div class="chest-line"></div></div>
+            <div class="arm arm-left"><i></i></div><div class="arm arm-right"><i></i></div>
+            <div class="hand hand-left"></div><div class="hand hand-right"></div>
+          </div>
+          <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">·</div>
+        </div>
+        <div class="robot-intro">
+          <div class="robot-name">NOVA <span>AI</span></div>
+          <div class="robot-status" id="robotStatus">Ready to chat with you</div>
+          <p>Ask me anything. I can help you think, learn, write, plan, and create.</p>
+          <button class="talk-button" id="talkButton"><span class="mic-icon">🎙</span><span id="talkLabel">Start talking</span><span class="button-wave"></span></button>
+          <small class="voice-hint" id="voiceHint">Tap the microphone and speak naturally</small>
+        </div>
+      </section>
+
+      <section class="chat-card">
+        <div class="chat-header"><div><b>Conversation</b><small>Talk to Nova naturally</small></div><span class="secure-label">✧ PRIVATE SESSION</span></div>
+        <div class="personality-bar">
+          <div class="personality-copy"><b>Choose robot personality</b><small>Switch the way Nova talks to you</small></div>
+          <div class="personality-options" id="personalityOptions">
+            <button class="personality-choice selected" data-personality="friendly" type="button"><span>🤖</span> Friendly</button>
+            <button class="personality-choice" data-personality="polite" type="button"><span>🎩</span> Sopan</button>
+            <button class="personality-choice" data-personality="genz" type="button"><span>⚡</span> Gen Z</button>
+            <button class="personality-choice" data-personality="grumpy" type="button"><span>😤</span> Pemarah</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message bot-message"><div class="mini-avatar">✦</div><div class="bubble-wrap"><span class="sender">NOVA</span><div class="bubble">Hey! I'm Nova, your AI robot friend. What are we exploring today?</div></div></div>
+        </div>
+        <div class="suggestions" id="suggestions">
+          <button>Explain something difficult</button><button>Help me with my assignment</button><button>Give me creative ideas</button>
+        </div>
+        <form class="composer" id="chatForm">
+          <textarea id="userInput" rows="1" placeholder="Message Nova..." autocomplete="off"></textarea>
+          <button class="send-button" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <div class="composer-foot"><span>Nova can make mistakes. Check important information.</span><span>Enter to send · Shift + Enter for new line</span></div>
+      </section>
+      <footer>Made to think with you <span>✦</span></footer>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
